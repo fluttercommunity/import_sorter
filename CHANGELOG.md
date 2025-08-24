@@ -1,3 +1,7 @@
+## 4.6.1
+
+- Fix to be usable with monorepos using Pub workspaces. ([#85](https://github.com/fluttercommunity/import_sorter/pull/85))
+
 ## 4.6.0
 
 - Fix generated_plugin_registrant.dart not being ignored ([#52](https://github.com/fluttercommunity/import_sorter/pull/52))
